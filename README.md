@@ -28,9 +28,9 @@ The goal is to understand customer purchasing patterns across age groups, catego
 
 ## 🗂️ Dataset
 - Format: CSV
-- Rows: 648
-- Columns: 13
-- Includes: demographics, purchase amount, category, review ratings, subscription status, shipping type, discount usage, previous purchases.
+- Rows: 3900
+- Columns: 18
+- Includes: gender,item purchased, purchase amount, category, review ratings, subscription status, shipping type, discount usage, previous purchases.
 
 ## 🖥️ Dashboard Screenshot
 ![Customer Behavior Dashboard](Customer_Behavior_Dashboard.png)
