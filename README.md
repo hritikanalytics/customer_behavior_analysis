@@ -33,7 +33,7 @@ The goal is to understand customer purchasing patterns across age groups, catego
 - Includes: demographics, purchase amount, category, review ratings, subscription status, shipping type, discount usage, previous purchases.
 
 ## 🖥️ Dashboard Screenshot
-![Customer Behavior Dashboard](Screenshot_2025-12-08.png)
+![Customer Behavior Dashboard](Customer_Behavior_Dashboard.png)
 
 > Screenshot of the Power BI dashboard showing customer metrics, category performance, and age group insights.
 
